@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Esrat Travel Blog | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
     <style>
         :root {
             --bg: #eef3f8;
@@ -252,6 +253,26 @@
 </head>
 
 <body>
+    <nav>
+        <div class="nav-logo">
+            <img src="images/esrat.svg" alt="esrat Logo" class="logo-img">
+            <h1>esrat's Travel Blog</h1>
+        </div>
+        <div class="nav-center">
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="tips.html">Travel Tips</a></li>
+                <li><a href="counter.html">Travel Counter</a></li>
+            </ul>
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Dark Mode">🌙</button>
+    </nav>
     <div class="login-screen" id="loginView">
         <section class="login-card" aria-labelledby="loginTitle">
             <div class="brand-badge"><span class="brand-dot"></span> Esrat Travel Blog</div>
